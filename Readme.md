@@ -1,3 +1,5 @@
+
+
 #### ChatGpt JAVA API Starter
 ##### 简介
 这是一个基于Java开发的ChatGpt API库，非常易于接入使用。
@@ -28,15 +30,18 @@
 
 ```java
    import org.springframework.beans.factory.annotation.Autowired;
+   import java.util.Map;
    
    @Autowired
    private ChatGptService chatGptService;
    // 调用方法即可，其他方法不赘述
-   TextResponse createTextCompletion(TextRequest data);
-   ImageResponse createImageGeneration(ImageRequest imageRequest);
+   TextResponse createTextCompletion(TextRequest textRequest, Map<String, String> bizParams);
+   ImageResponse createImageGeneration(ImageRequest imageRequest, Map<String, String> bizParams);
+   ChatResponse createChatCompletion(ChatRequest request, Map<String, String> bizParams);
+   TranscriptionResponse createTranscription(TranscriptionRequest request, Map<String, String> bizParams);
    
 ```
 
 
 ## 我使用这个starter制作了一个微信小程序：AI文图，欢迎交流~
-![little-program](https://user-images.githubusercontent.com/3371714/219958080-f537f271-3d1b-41e1-86cf-1036d04ab6ba.jpeg)
+![little-program](https://user.githubusercontent.com/3371714/219958080-f537f271-3d1b-41e1-86cf-1036d04ab6ba.jpeg)
